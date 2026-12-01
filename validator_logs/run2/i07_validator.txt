@@ -1,0 +1,317 @@
+Room r00 is age-mixed 1/2 on day 0
+Room r01 is age-mixed 1/2 on day 0
+Room r01 is age-mixed 1/2 on day 1
+Room r01 is age-mixed 1/2 on day 2
+Room r01 is age-mixed 1/2 on day 8
+Room r01 is age-mixed 1/2 on day 9
+Room r01 is age-mixed 1/2 on day 10
+Room r01 is age-mixed 1/2 on day 11
+Room r02 is age-mixed 1/2 on day 3
+Room r02 is age-mixed 1/2 on day 4
+Room r03 is age-mixed 1/2 on day 7
+Room r04 is age-mixed 1/2 on day 3
+Room r04 is age-mixed 1/2 on day 8
+Room r04 is age-mixed 1/2 on day 9
+Room r04 is age-mixed 1/2 on day 10
+Room r04 is age-mixed 1/2 on day 11
+Room r04 is age-mixed 1/2 on day 12
+Room r05 is age-mixed 1/2 on day 1
+Room r05 is age-mixed 1/2 on day 2
+Room r07 is age-mixed 1/2 on day 0
+Room r07 is age-mixed 1/2 on day 1
+Room r07 is age-mixed 1/2 on day 2
+Room r07 is age-mixed 1/2 on day 3
+Room r07 is age-mixed 1/2 on day 4
+Room r07 is age-mixed 1/2 on day 5
+Room r08 is age-mixed 1/2 on day 4
+Room r08 is age-mixed 1/2 on day 5
+Room r08 is age-mixed 1/2 on day 6
+Room r08 is age-mixed 1/2 on day 7
+Room r10 is age-mixed 0/2 on day 0
+Room r10 is age-mixed 0/2 on day 1
+Room r10 is age-mixed 0/2 on day 3
+Room r10 is age-mixed 0/2 on day 4
+Room r10 is age-mixed 0/2 on day 5
+Room r10 is age-mixed 0/2 on day 6
+Room r10 is age-mixed 0/2 on day 7
+Room r10 is age-mixed 0/2 on day 8
+Room r12 is age-mixed 1/2 on day 4
+Room r12 is age-mixed 1/2 on day 5
+Room r12 is age-mixed 1/2 on day 6
+Room r12 is age-mixed 1/2 on day 7
+Room r12 is age-mixed 1/2 on day 8
+Room r12 is age-mixed 1/2 on day 9
+Nurse n09 is underqualified for patient p23 in room r00 in shift 9 (day3@early)
+Nurse n25 is underqualified for patient p23 in room r00 in shift 10 (day3@late)
+Nurse n08 is underqualified for patient p36 in room r00 in shift 28 (day9@late)
+Nurse n08 is underqualified for patient p73 in room r00 in shift 28 (day9@late)
+Nurse n08 is underqualified for patient p33 in room r00 in shift 31 (day10@late)
+Nurse n09 is underqualified for occupant a08 in room r01 in shift 6 (day2@early)
+Nurse n09 is underqualified for patient p22 in room r01 in shift 13 (day4@late)
+Nurse n18 is underqualified for patient p35 in room r01 in shift 16 (day5@late)
+Nurse n05 is underqualified for patient p31 in room r01 in shift 31 (day10@late)
+Nurse n25 is underqualified for patient p43 in room r01 in shift 33 (day11@early)
+Nurse n02 is underqualified for patient p75 in room r02 in shift 10 (day3@late)
+Nurse n01 is underqualified for patient p26 in room r02 in shift 12 (day4@early)
+Nurse n02 is underqualified for patient p75 in room r02 in shift 13 (day4@late)
+Nurse n07 is underqualified for patient p26 in room r02 in shift 14 (day4@night)
+Nurse n19 is underqualified for patient p60 in room r02 in shift 25 (day8@late)
+Nurse n24 is underqualified for patient p60 in room r02 in shift 27 (day9@early)
+Nurse n28 is underqualified for patient p60 in room r02 in shift 28 (day9@late)
+Nurse n05 is underqualified for occupant a18 in room r03 in shift 4 (day1@late)
+Nurse n23 is underqualified for patient p70 in room r03 in shift 10 (day3@late)
+Nurse n23 is underqualified for patient p70 in room r03 in shift 13 (day4@late)
+Nurse n19 is underqualified for patient p74 in room r03 in shift 25 (day8@late)
+Nurse n19 is underqualified for patient p25 in room r03 in shift 28 (day9@late)
+Nurse n19 is underqualified for patient p74 in room r03 in shift 28 (day9@late)
+Nurse n19 is underqualified for patient p25 in room r03 in shift 31 (day10@late)
+Nurse n19 is underqualified for patient p74 in room r03 in shift 31 (day10@late)
+Nurse n26 is underqualified for patient p61 in room r04 in shift 10 (day3@late)
+Nurse n26 is underqualified for patient p66 in room r04 in shift 10 (day3@late)
+Nurse n12 is underqualified for patient p18 in room r04 in shift 12 (day4@early)
+Nurse n12 is underqualified for patient p57 in room r04 in shift 18 (day6@early)
+Nurse n23 is underqualified for patient p57 in room r04 in shift 19 (day6@late)
+Nurse n26 is underqualified for patient p57 in room r04 in shift 22 (day7@late)
+Nurse n16 is underqualified for patient p55 in room r04 in shift 28 (day9@late)
+Nurse n12 is underqualified for patient p55 in room r04 in shift 31 (day10@late)
+Nurse n12 is underqualified for patient p57 in room r04 in shift 31 (day10@late)
+Nurse n19 is underqualified for patient p19 in room r05 in shift 4 (day1@late)
+Nurse n20 is underqualified for patient p47 in room r05 in shift 10 (day3@late)
+Nurse n07 is underqualified for patient p47 in room r05 in shift 11 (day3@night)
+Nurse n04 is underqualified for occupant a04 in room r05 in shift 15 (day5@early)
+Nurse n24 is underqualified for patient p47 in room r05 in shift 19 (day6@late)
+Nurse n24 is underqualified for patient p50 in room r05 in shift 19 (day6@late)
+Nurse n24 is underqualified for patient p63 in room r05 in shift 19 (day6@late)
+Nurse n04 is underqualified for patient p06 in room r05 in shift 22 (day7@late)
+Nurse n04 is underqualified for patient p63 in room r05 in shift 22 (day7@late)
+Nurse n24 is underqualified for patient p49 in room r05 in shift 27 (day9@early)
+Nurse n02 is underqualified for patient p17 in room r05 in shift 28 (day9@late)
+Nurse n02 is underqualified for patient p49 in room r05 in shift 28 (day9@late)
+Nurse n05 is underqualified for patient p29 in room r06 in shift 4 (day1@late)
+Nurse n25 is underqualified for patient p08 in room r06 in shift 19 (day6@late)
+Nurse n10 is underqualified for patient p09 in room r06 in shift 22 (day7@late)
+Nurse n12 is underqualified for patient p08 in room r06 in shift 27 (day9@early)
+Nurse n19 is underqualified for patient p08 in room r06 in shift 28 (day9@late)
+Nurse n24 is underqualified for occupant a17 in room r07 in shift 10 (day3@late)
+Nurse n15 is underqualified for occupant a01 in room r07 in shift 12 (day4@early)
+Nurse n15 is underqualified for occupant a17 in room r07 in shift 12 (day4@early)
+Nurse n15 is underqualified for occupant a01 in room r07 in shift 16 (day5@late)
+Nurse n15 is underqualified for occupant a17 in room r07 in shift 16 (day5@late)
+Nurse n01 is underqualified for patient p76 in room r07 in shift 24 (day8@early)
+Nurse n09 is underqualified for patient p76 in room r07 in shift 25 (day8@late)
+Nurse n26 is underqualified for patient p67 in room r07 in shift 27 (day9@early)
+Nurse n26 is underqualified for patient p76 in room r07 in shift 27 (day9@early)
+Nurse n01 is underqualified for patient p67 in room r07 in shift 28 (day9@late)
+Nurse n01 is underqualified for patient p76 in room r07 in shift 28 (day9@late)
+Nurse n08 is underqualified for patient p69 in room r08 in shift 4 (day1@late)
+Nurse n24 is underqualified for patient p69 in room r08 in shift 10 (day3@late)
+Nurse n17 is underqualified for patient p27 in room r08 in shift 13 (day4@late)
+Nurse n17 is underqualified for patient p78 in room r08 in shift 13 (day4@late)
+Nurse n10 is underqualified for patient p20 in room r08 in shift 14 (day4@night)
+Nurse n10 is underqualified for patient p20 in room r08 in shift 19 (day6@late)
+Nurse n10 is underqualified for patient p78 in room r08 in shift 19 (day6@late)
+Nurse n17 is underqualified for patient p78 in room r08 in shift 22 (day7@late)
+Nurse n26 is underqualified for patient p15 in room r08 in shift 27 (day9@early)
+Nurse n26 is underqualified for patient p16 in room r08 in shift 27 (day9@early)
+Nurse n26 is underqualified for patient p65 in room r08 in shift 27 (day9@early)
+Nurse n28 is underqualified for patient p15 in room r08 in shift 28 (day9@late)
+Nurse n20 is underqualified for patient p65 in room r08 in shift 30 (day10@early)
+Nurse n18 is underqualified for patient p30 in room r09 in shift 10 (day3@late)
+Nurse n12 is underqualified for occupant a11 in room r09 in shift 12 (day4@early)
+Nurse n04 is underqualified for occupant a07 in room r10 in shift 1 (day0@late)
+Nurse n20 is underqualified for occupant a07 in room r10 in shift 3 (day1@early)
+Nurse n19 is underqualified for occupant a07 in room r10 in shift 4 (day1@late)
+Nurse n26 is underqualified for occupant a07 in room r10 in shift 10 (day3@late)
+Nurse n26 is underqualified for patient p04 in room r10 in shift 10 (day3@late)
+Nurse n01 is underqualified for occupant a07 in room r10 in shift 12 (day4@early)
+Nurse n01 is underqualified for patient p04 in room r10 in shift 12 (day4@early)
+Nurse n18 is underqualified for patient p04 in room r10 in shift 13 (day4@late)
+Nurse n26 is underqualified for occupant a07 in room r10 in shift 19 (day6@late)
+Nurse n26 is underqualified for patient p04 in room r10 in shift 22 (day7@late)
+Nurse n22 is underqualified for patient p12 in room r10 in shift 28 (day9@late)
+Nurse n22 is underqualified for patient p28 in room r10 in shift 37 (day12@late)
+Nurse n24 is underqualified for occupant a10 in room r11 in shift 0 (day0@early)
+Nurse n08 is underqualified for occupant a10 in room r11 in shift 4 (day1@late)
+Nurse n20 is underqualified for patient p45 in room r11 in shift 10 (day3@late)
+Nurse n20 is underqualified for patient p56 in room r11 in shift 10 (day3@late)
+Nurse n19 is underqualified for patient p05 in room r11 in shift 12 (day4@early)
+Nurse n19 is underqualified for patient p56 in room r11 in shift 12 (day4@early)
+Nurse n02 is underqualified for patient p05 in room r11 in shift 13 (day4@late)
+Nurse n10 is underqualified for patient p01 in room r11 in shift 19 (day6@late)
+Nurse n10 is underqualified for patient p05 in room r11 in shift 19 (day6@late)
+Nurse n09 is underqualified for patient p58 in room r11 in shift 25 (day8@late)
+Nurse n19 is underqualified for patient p13 in room r12 in shift 12 (day4@early)
+Nurse n16 is underqualified for patient p11 in room r12 in shift 16 (day5@late)
+Nurse n16 is underqualified for patient p11 in room r12 in shift 19 (day6@late)
+Nurse n25 is underqualified for patient p11 in room r12 in shift 22 (day7@late)
+Nurse n02 is underqualified for patient p48 in room r12 in shift 24 (day8@early)
+Nurse n02 is underqualified for patient p59 in room r12 in shift 24 (day8@early)
+Nurse n20 is underqualified for patient p11 in room r12 in shift 25 (day8@late)
+Nurse n20 is underqualified for patient p48 in room r12 in shift 25 (day8@late)
+Nurse n20 is underqualified for patient p59 in room r12 in shift 25 (day8@late)
+Nurse n02 is underqualified for patient p48 in room r12 in shift 28 (day9@late)
+3 distinct nurses for occupant a00
+7 distinct nurses for occupant a01
+3 distinct nurses for occupant a02
+5 distinct nurses for occupant a03
+7 distinct nurses for occupant a04
+4 distinct nurses for occupant a05
+3 distinct nurses for occupant a06
+9 distinct nurses for occupant a07
+5 distinct nurses for occupant a08
+4 distinct nurses for occupant a09
+3 distinct nurses for occupant a10
+6 distinct nurses for occupant a11
+5 distinct nurses for occupant a12
+3 distinct nurses for occupant a13
+5 distinct nurses for occupant a14
+7 distinct nurses for occupant a15
+3 distinct nurses for occupant a16
+7 distinct nurses for occupant a17
+4 distinct nurses for occupant a18
+3 distinct nurses for occupant a19
+3 distinct nurses for patient p00
+7 distinct nurses for patient p01
+7 distinct nurses for patient p03
+7 distinct nurses for patient p04
+7 distinct nurses for patient p05
+6 distinct nurses for patient p06
+7 distinct nurses for patient p07
+9 distinct nurses for patient p08
+5 distinct nurses for patient p09
+6 distinct nurses for patient p10
+11 distinct nurses for patient p11
+4 distinct nurses for patient p12
+6 distinct nurses for patient p13
+8 distinct nurses for patient p14
+7 distinct nurses for patient p15
+7 distinct nurses for patient p16
+6 distinct nurses for patient p17
+7 distinct nurses for patient p18
+4 distinct nurses for patient p19
+5 distinct nurses for patient p20
+6 distinct nurses for patient p21
+4 distinct nurses for patient p22
+5 distinct nurses for patient p23
+5 distinct nurses for patient p24
+5 distinct nurses for patient p25
+4 distinct nurses for patient p26
+5 distinct nurses for patient p27
+6 distinct nurses for patient p28
+6 distinct nurses for patient p29
+7 distinct nurses for patient p30
+5 distinct nurses for patient p31
+5 distinct nurses for patient p32
+7 distinct nurses for patient p33
+5 distinct nurses for patient p34
+5 distinct nurses for patient p35
+9 distinct nurses for patient p36
+5 distinct nurses for patient p37
+6 distinct nurses for patient p39
+5 distinct nurses for patient p40
+3 distinct nurses for patient p41
+5 distinct nurses for patient p42
+5 distinct nurses for patient p43
+5 distinct nurses for patient p44
+4 distinct nurses for patient p45
+6 distinct nurses for patient p46
+7 distinct nurses for patient p47
+6 distinct nurses for patient p48
+6 distinct nurses for patient p49
+5 distinct nurses for patient p50
+4 distinct nurses for patient p53
+5 distinct nurses for patient p54
+8 distinct nurses for patient p55
+6 distinct nurses for patient p56
+10 distinct nurses for patient p57
+6 distinct nurses for patient p58
+5 distinct nurses for patient p59
+5 distinct nurses for patient p60
+4 distinct nurses for patient p61
+5 distinct nurses for patient p63
+5 distinct nurses for patient p64
+6 distinct nurses for patient p65
+5 distinct nurses for patient p66
+8 distinct nurses for patient p67
+3 distinct nurses for patient p68
+5 distinct nurses for patient p69
+3 distinct nurses for patient p70
+8 distinct nurses for patient p71
+5 distinct nurses for patient p72
+7 distinct nurses for patient p73
+6 distinct nurses for patient p74
+4 distinct nurses for patient p75
+5 distinct nurses for patient p76
+5 distinct nurses for patient p77
+5 distinct nurses for patient p78
+Operating theater t0 is open on day 2
+Operating theater t0 is open on day 4
+Operating theater t0 is open on day 7
+Operating theater t0 is open on day 9
+Operating theater t0 is open on day 11
+Operating theater t1 is open on day 1
+Operating theater t1 is open on day 3
+Operating theater t1 is open on day 6
+Operating theater t1 is open on day 8
+Operating theater t1 is open on day 9
+Operating theater t1 is open on day 13
+Operating theater t2 is open on day 3
+Operating theater t2 is open on day 8
+Operating theater t3 is open on day 3
+Operating theater t3 is open on day 4
+Operating theater t3 is open on day 7
+Surgeon s0 operates in 2 distinct operating theaters
+Surgeon s1 operates in 2 distinct operating theaters
+Patient p00 has been delayed for 12 days
+Patient p01 has been delayed for 2 days
+Patient p07 has been delayed for 2 days
+Patient p15 has been delayed for 5 days
+Patient p17 has been delayed for 5 days
+Patient p22 has been delayed for 1 days
+Patient p24 has been delayed for 10 days
+Patient p25 has been delayed for 8 days
+Patient p28 has been delayed for 5 days
+Patient p31 has been delayed for 7 days
+Patient p33 has been delayed for 8 days
+Patient p37 has been delayed for 2 days
+Patient p39 has been delayed for 1 days
+Patient p41 has been delayed for 10 days
+Patient p47 has been delayed for 2 days
+Patient p48 has been delayed for 4 days
+Patient p49 has been delayed for 7 days
+Patient p54 has been delayed for 4 days
+Patient p55 has been delayed for 1 days
+Patient p57 has been delayed for 2 days
+Patient p58 has been delayed for 3 days
+Patient p63 has been delayed for 4 days
+Patient p65 has been delayed for 7 days
+Patient p67 has been delayed for 4 days
+Patient p72 has been delayed for 1 days
+Patient p76 has been delayed for 6 days
+Elective patient p02 is unscheduled
+Elective patient p38 is unscheduled
+Elective patient p51 is unscheduled
+Elective patient p52 is unscheduled
+Elective patient p62 is unscheduled
+VIOLATIONS: 
+RoomGenderMix.....................0
+PatientRoomCompatibility..........0
+SurgeonOvertime...................0
+OperatingTheaterOvertime..........0
+MandatoryUnscheduledPatients......0
+AdmissionDay......................0
+RoomCapacity......................0
+NursePresence.....................0
+UncoveredRoom.....................0
+Total violations = 0
+
+COSTS (weight X cost): 
+RoomAgeMix...........................255 (  5 X  51)
+RoomSkillLevel......................1230 ( 10 X 123)
+ContinuityOfCare....................2600 (  5 X 520)
+ExcessiveNurseWorkload.................0 (  5 X   0)
+OpenOperatingTheater.................320 ( 20 X  16)
+SurgeonTransfer........................2 (  1 X   2)
+PatientDelay........................1230 ( 10 X 123)
+ElectiveUnscheduledPatients.........2250 (450 X   5)
+Total cost = 7887

@@ -1,0 +1,2 @@
+instance,instance_file,solution_file,exit_code,status,log_file
+i27,./dataset/i27.json,./final_solutions/run8/i27.json,0,SUCCESS,./validator_logs/run8/i27_validator.txt

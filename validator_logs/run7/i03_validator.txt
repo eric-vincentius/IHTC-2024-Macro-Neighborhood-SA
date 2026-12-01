@@ -1,0 +1,116 @@
+Room r3 is age-mixed 1/2 on day 3
+Room r3 is age-mixed 1/2 on day 4
+Room r3 is age-mixed 1/2 on day 5
+Room r3 is age-mixed 1/2 on day 6
+Nurse n08 is underqualified for patient p42 in room r0 in shift 4 (day1@late)
+Nurse n01 is underqualified for patient p23 in room r0 in shift 18 (day6@early)
+Nurse n01 is underqualified for patient p23 in room r0 in shift 21 (day7@early)
+Nurse n01 is underqualified for patient p17 in room r0 in shift 33 (day11@early)
+Nurse n08 is underqualified for patient p36 in room r1 in shift 4 (day1@late)
+Nurse n01 is underqualified for patient p01 in room r1 in shift 6 (day2@early)
+Nurse n08 is underqualified for patient p13 in room r1 in shift 9 (day3@early)
+Nurse n08 is underqualified for patient p14 in room r1 in shift 9 (day3@early)
+Nurse n01 is underqualified for patient p01 in room r1 in shift 18 (day6@early)
+Nurse n02 is underqualified for patient p16 in room r1 in shift 30 (day10@early)
+Nurse n02 is underqualified for patient p20 in room r1 in shift 30 (day10@early)
+Nurse n03 is underqualified for patient p24 in room r1 in shift 35 (day11@night)
+Nurse n04 is underqualified for patient p20 in room r1 in shift 37 (day12@late)
+Nurse n04 is underqualified for patient p24 in room r1 in shift 37 (day12@late)
+Nurse n02 is underqualified for patient p41 in room r2 in shift 33 (day11@early)
+Nurse n04 is underqualified for patient p41 in room r2 in shift 34 (day11@late)
+Nurse n08 is underqualified for patient p08 in room r2 in shift 37 (day12@late)
+Nurse n02 is underqualified for occupant a2 in room r3 in shift 1 (day0@late)
+Nurse n01 is underqualified for occupant a2 in room r3 in shift 6 (day2@early)
+Nurse n02 is underqualified for patient p33 in room r3 in shift 18 (day6@early)
+Nurse n01 is underqualified for patient p21 in room r3 in shift 21 (day7@early)
+Nurse n01 is underqualified for patient p15 in room r3 in shift 33 (day11@early)
+Nurse n04 is underqualified for patient p15 in room r3 in shift 37 (day12@late)
+3 distinct nurses for occupant a0
+3 distinct nurses for occupant a1
+4 distinct nurses for occupant a2
+5 distinct nurses for patient p01
+7 distinct nurses for patient p02
+4 distinct nurses for patient p06
+5 distinct nurses for patient p08
+5 distinct nurses for patient p13
+4 distinct nurses for patient p14
+5 distinct nurses for patient p15
+6 distinct nurses for patient p16
+5 distinct nurses for patient p17
+5 distinct nurses for patient p19
+6 distinct nurses for patient p20
+6 distinct nurses for patient p21
+6 distinct nurses for patient p23
+6 distinct nurses for patient p24
+5 distinct nurses for patient p26
+6 distinct nurses for patient p33
+4 distinct nurses for patient p34
+5 distinct nurses for patient p36
+4 distinct nurses for patient p39
+4 distinct nurses for patient p41
+5 distinct nurses for patient p42
+Operating theater t0 is open on day 2
+Operating theater t0 is open on day 7
+Operating theater t0 is open on day 9
+Operating theater t1 is open on day 1
+Operating theater t1 is open on day 3
+Operating theater t1 is open on day 8
+Operating theater t1 is open on day 11
+Patient p02 has been delayed for 4 days
+Patient p06 has been delayed for 5 days
+Patient p08 has been delayed for 10 days
+Patient p15 has been delayed for 10 days
+Patient p16 has been delayed for 6 days
+Patient p17 has been delayed for 4 days
+Patient p19 has been delayed for 1 days
+Patient p20 has been delayed for 1 days
+Patient p24 has been delayed for 7 days
+Patient p26 has been delayed for 6 days
+Patient p34 has been delayed for 7 days
+Patient p39 has been delayed for 2 days
+Elective patient p00 is unscheduled
+Elective patient p03 is unscheduled
+Elective patient p04 is unscheduled
+Elective patient p05 is unscheduled
+Elective patient p07 is unscheduled
+Elective patient p09 is unscheduled
+Elective patient p10 is unscheduled
+Elective patient p11 is unscheduled
+Elective patient p12 is unscheduled
+Elective patient p18 is unscheduled
+Elective patient p22 is unscheduled
+Elective patient p25 is unscheduled
+Elective patient p27 is unscheduled
+Elective patient p28 is unscheduled
+Elective patient p29 is unscheduled
+Elective patient p30 is unscheduled
+Elective patient p31 is unscheduled
+Elective patient p32 is unscheduled
+Elective patient p35 is unscheduled
+Elective patient p37 is unscheduled
+Elective patient p38 is unscheduled
+Elective patient p40 is unscheduled
+Elective patient p43 is unscheduled
+Elective patient p44 is unscheduled
+VIOLATIONS: 
+RoomGenderMix.....................0
+PatientRoomCompatibility..........0
+SurgeonOvertime...................0
+OperatingTheaterOvertime..........0
+MandatoryUnscheduledPatients......0
+AdmissionDay......................0
+RoomCapacity......................0
+NursePresence.....................0
+UncoveredRoom.....................0
+Total violations = 0
+
+COSTS (weight X cost): 
+RoomAgeMix............................20 (  5 X   4)
+RoomSkillLevel.......................115 (  5 X  23)
+ContinuityOfCare.....................590 (  5 X 118)
+ExcessiveNurseWorkload.................0 (  5 X   0)
+OpenOperatingTheater.................350 ( 50 X   7)
+SurgeonTransfer........................0 (  1 X   0)
+PatientDelay.........................945 ( 15 X  63)
+ElectiveUnscheduledPatients.........9600 (400 X  24)
+Total cost = 11620
