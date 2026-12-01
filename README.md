@@ -1,6 +1,6 @@
-# Integrated Hospital Treatment Planning (IHTP) Optimizer
+# Integrated Healthcare Timetabling Competition (IHTC) 2024 Solution Using Adaptive Macro-Neighborhood-Based Simulated Annealing 
 
-This repository contains the implementation of an optimization algorithm for the **Integrated Hospital Treatment Planning (IHTP)** problem. The project is developed as part of an undergraduate thesis and focuses on generating optimized hospital treatment schedules while minimizing hard and soft constraint costs.
+This repository contains the implementation of an optimization algorithm for the **Integrated Healthcare Timetabling Competition (IHTC)** problem. The project is developed as part of an undergraduate thesis and focuses on generating optimized hospital treatment schedules while avoiding hard constraint violations and minimize soft constraint costs.
 
 The repository includes:
 
